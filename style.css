@@ -1,0 +1,28 @@
+:root {
+  --royal-purple: #4B0082;
+  --royal-purple-2: #3d086f;
+  --mint: #2ee6c2;
+  --muted: #bdb6d9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', sans-serif; background: linear-gradient(to bottom, var(--royal-purple), var(--royal-purple-2)); color: white; line-height: 1.6; }
+header { background: var(--royal-purple); position: sticky; top: 0; z-index: 100; }
+header .container { max-width: 1100px; margin: 0 auto; padding: 1rem; display: flex; justify-content: space-between; align-items: center; }
+nav a { margin-left: 1rem; color: white; text-decoration: none; font-size: 0.9rem; }
+nav a:hover { color: var(--mint); }
+section { max-width: 1100px; margin: auto; padding: 3rem 1rem; }
+h1, h2, h3 { font-weight: bold; }
+.hero { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+@media (min-width: 768px) { .hero { grid-template-columns: 2fr 1fr; } }
+.btn { display: inline-block; padding: 0.7rem 1.2rem; margin: 0.3rem; border-radius: 8px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; }
+.btn-mint { background: var(--mint); color: var(--royal-purple); }
+.btn-glass { border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: white; }
+.skills, .projects, .experience { display: grid; gap: 1rem; }
+@media (min-width: 768px) { .skills { grid-template-columns: repeat(3,1fr); } .projects { grid-template-columns: repeat(3,1fr); } }
+.card { background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 1rem; }
+.skillbar { background: rgba(255,255,255,0.1); border-radius: 10px; overflow: hidden; height: 8px; margin-top: 0.3rem; }
+.skillbar-fill { height: 8px; background: linear-gradient(90deg, var(--mint), #b2ffea); }
+input, textarea { width:100%; padding:0.7rem; margin:0.3rem 0; border-radius:6px; border:none; }
+footer { border-top: 1px solid rgba(255,255,255,0.1); text-align: center; padding: 1rem; font-size: 0.8rem; color: var(--muted); }
+.intro { color: var(--mint); font-weight:600; text-transform:uppercase; }
+.percent { float:right; }

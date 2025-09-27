@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Shah Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Dhruv Shah</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="intro">Hello, I'm</p>
+      <h2>Dhruv Shah — Aspiring Data Scientist</h2>
+      <p>I build data-driven solutions using Python, statistics, and visualization. Passionate about turning messy datasets into insights and building predictive models.</p>
+      <div>
+        <a href="#projects" class="btn btn-glass">See Projects</a>
+        <a href="#contact" class="btn btn-mint">Contact Me</a>
+        <a href="#skills" class="btn btn-glass">My Skills</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Quick Stats</h3>
+      <div>
+        <div>Python <span class="percent">92%</span></div>
+        <div class="skillbar"><div class="skillbar-fill" style="width:92%"></div></div>
+      </div>
+      <div>
+        <div>Data Analysis <span class="percent">86%</span></div>
+        <div class="skillbar"><div class="skillbar-fill" style="width:86%"></div></div>
+      </div>
+      <div>
+        <div>Machine Learning <span class="percent">74%</span></div>
+        <div class="skillbar"><div class="skillbar-fill" style="width:74%"></div></div>
+      </div>
+      <div>
+        <div>SQL & Excel <span class="percent">80%</span></div>
+        <div class="skillbar"><div class="skillbar-fill" style="width:80%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>I'm Dhruv, an aspiring data scientist currently in FYDS. Skilled in Python, Excel, visualization, and eager to apply ML for real-world solutions.</p>
+  </section>
+
+  <section id="skills">
+    <h3>Skills & Tools</h3>
+    <div class="skills">
+      <div class="card"><h4>Programming</h4><p>Python, pandas, numpy, scikit-learn, statsmodels</p></div>
+      <div class="card"><h4>Visualization & BI</h4><p>matplotlib, seaborn, plotly, Tableau, Power BI</p></div>
+      <div class="card"><h4>Web & Tools</h4><p>HTML, CSS, JavaScript, Git, Excel, Word, PowerPoint</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Selected Projects</h3>
+    <div class="projects">
+      <div class="card"><h4>Sales Forecasting</h4><p>Forecasted weekly sales with ARIMA and XGBoost.</p></div>
+      <div class="card"><h4>Customer Segmentation</h4><p>RFM clustering to identify high-value customers.</p></div>
+      <div class="card"><h4>Interactive Dashboard</h4><p>Built KPIs dashboard with drill-down features in Tableau/Power BI.</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h3>Experience</h3>
+    <div class="experience">
+      <div class="card"><h4>Data Analyst Intern (Example)</h4><p>ABC Analytics (Jun–Aug 2024)<br>- Performed EDA<br>- Built A/B testing reports<br>- Automated reporting</p></div>
+      <div class="card"><h4>Student Researcher</h4><p>University Project (Jan–May 2024)<br>- NLP pipeline for text classification<br>- Documented evaluation metrics</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <form method="post" action="#">
+      <input type="text" placeholder="Your name" required />
+      <input type="email" placeholder="Your email" required />
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit" class="btn btn-mint">Send Message</button>
+    </form>
+    <p>Email: dhruv.email@example.com | Location: Mumbai, India | LinkedIn: linkedin.com/in/dhruv-example</p>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Dhruv Shah — Aspiring Data Scientist</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
